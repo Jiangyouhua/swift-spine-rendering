@@ -66,7 +66,7 @@ public final class SpineView: MTKView {
         depthStencilPixelFormat = .spineDepthTexture
         framebufferOnly = false
 
-        addFpsLabel()
+//        addFpsLabel()
     }
 
     @available(*, unavailable)
@@ -213,7 +213,7 @@ public final class SpineView: MTKView {
             let renderPassDescriptor = MTLRenderPassDescriptor()
             renderPassDescriptor.colorAttachments[0].texture = drawableTexture
             renderPassDescriptor.colorAttachments[0].loadAction = loadAction
-            renderPassDescriptor.colorAttachments[0].clearColor = MTLClearColor(red: 0.3, green: 0.3, blue: 0.3, alpha: 1)
+            renderPassDescriptor.colorAttachments[0].clearColor = MTLClearColor(red: 0, green: 0, blue: 0, alpha: 0)
 
             renderPassDescriptor.depthAttachment = MTLRenderPassDepthAttachmentDescriptor()
             renderPassDescriptor.depthAttachment.clearDepth = 1
